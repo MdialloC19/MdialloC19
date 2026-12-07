@@ -1,19 +1,36 @@
-# Hi there, I'm MdialloC19 👋
+# Moussa Diallo
 
-Welcome to my GitHub profile! I'm a passionate developer always eager to learn new technologies and improve my skills. Below you'll find a little bit about me and my work.
+**Software Engineer · Applied Machine Learning · Scientific Computing · Embedded Systems**
 
-I'm a passionate developer always looking for new challenges and innovations to explore. I love transforming ideas into concrete solutions, continuously learning, and sharing my discoveries.
+I build software for scientific and engineering problems, with an emphasis on reproducible experiments and clearly stated limits. At SENSAT Sénégal, I worked on embedded software and simulation for the GaindeSat program. My current focus is on evaluating machine learning systems and protecting personal data in LLM workflows.
 
-<div align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Coding Gif">
-</div>
+[Portfolio](https://www.mdialloc19.com) · [LinkedIn](https://www.linkedin.com/in/moussa-diallo2022/)
 
-## 📫 How to reach me
-- Email: moussa.diallo.dev@gmail.com
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/moussa-diallo2022/)
-- Twitter: [X](https://x.com/mosikasika_c19)
+## Selected projects
 
----
+| Project | What to look at |
+| --- | --- |
+| [Satellite Eclipse Calculator](https://github.com/MdialloC19/satellite-eclipse-calculator) | Java service for estimating Earth-shadow eclipse intervals from orbital elements. The repository documents a 75-state comparison against Vallado's SGP4 and a 1,440-position comparison against IGS precise orbits. These checks cover propagated states and positions; independent validation of eclipse entry and exit times is still open. |
+| [TérangaOS](https://github.com/MdialloC19/teranga-os) | Open-source Linux distribution project for African users. Start with the build documentation and the C command-line tooling. |
+| [Algorithm Testing with Jest](https://github.com/MdialloC19/Algorithme_test_Jest) | JavaScript algorithms with Jest tests. A small project that shows how I test behavior, not just how I implement it. |
+
+## Research in progress
+
+- **Privacy LLM:** Exploring local detection and redaction of personal information before sending prompts to external LLM providers. The evaluation will track missed sensitive entities, unnecessary redactions, and the usefulness of the resulting answers.
+- **SemEval 2027 · Multimodal Framing in the News:** Preparing an English image-framing baseline and a reproducible evaluation, with error analysis beyond the aggregate score.
+
+## Technical stack
+
+| Area | Tools and methods |
+| --- | --- |
+| **Applied ML & evaluation** | Python, NumPy, pandas, scikit-learn, Jupyter · supervised learning, baselines, and model evaluation |
+| **Scientific & embedded software** | Java, C, FreeRTOS, Linux · orbital simulation, firmware, and validation against reference data |
+| **Software engineering** | Spring Boot, JavaScript/TypeScript, React, Git, Docker, Jest · APIs, testing, and reproducible development environments |
+| **Current project work** | PyTorch for image-model experiments; Rust for systems programming |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/moussa-diallo2022/) · [Portfolio](https://www.mdialloc19.com) · [Email](mailto:moussa.diallo.dev@gmail.com)
 
 ## 🌟 Social & Proof Badges
 
@@ -33,50 +50,55 @@ I'm a passionate developer always looking for new challenges and innovations to 
 
 ---
 
-## 🚀 Fun Facts  
+## 📊 My Language Trends & 📈 GitHub Stats  
 
-- **I’m always exploring the intersection of technology and innovation.**  
-- **Passionate about AI/ML applications** and building intelligent systems.
-- When I'm not coding, you'll find me learning new languages, exploring new places, or brainstorming my next big project!
-## 🛠️ My Favorite Tools  
+### 🔥 Contribution Activity & Streak
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MdialloC19&theme=radical&hide_border=false" alt="GitHub Streak Stats">
+</div>
 
+### 📈 Detailed Statistics
 <table>
   <tr>
-    <td>
-      <h3>💻 Programming Languages</h3>
-      <ul>
-        <li><strong>JavaScript/TypeScript</strong> (React, NestJS, Express)</li>
-        <li><strong>Rust</strong> (Systems programming, WebAssembly)</li>
-        <li><strong>Java</strong> (Spring Framework)</li>
-        <li><strong>Python</strong> (AI/ML, Data Science)</li>
-        <li><strong>C/C++</strong> (Embedded, Performance-critical)</li>
-        <li><strong>MATLAB</strong></li>
-      </ul>
+    <td align="center" width="50%">
+      <b>📊 Language Trends (Last Year)</b><br>
+      <img src="https://api.githubtrends.io/user/svg/MdialloC19/langs?time_range=one_year&use_percent=True&theme=bright_lights" alt="Language Trends">
     </td>
-    <td>
-      <h3>📚 Frameworks & Libraries</h3>
-      <ul>
-        <li><strong>React</strong></li>
-        <li><strong>NestJS</strong></li>
-        <li><strong>Express.js</strong></li>
-        <li><strong>Spring Boot</strong></li>
-        <li><strong>PyTorch / TensorFlow</strong></li>
-        <li><strong>scikit-learn</strong></li>
-      </ul>
-    </td>
-    <td>
-      <h3>🔧 Tools & Platforms</h3>
-      <ul>
-        <li><strong>Git/GitHub</strong></li>
-        <li><strong>Postman</strong></li>
-        <li><strong>Docker</strong></li>
-        <li><strong>Visual Studio Code</strong></li>
-        <li><strong>JIRA</strong></li>
-        <li><strong>Jupyter Notebooks</strong></li>
-      </ul>
+    <td align="center" width="50%">
+      <b>📈 GitHub Stats</b><br>
+      <img src="https://github-readme-stats.vercel.app/api?username=MdialloC19&show_icons=true&theme=radical&hide_border=false&count_private=true" alt="GitHub Stats">
     </td>
   </tr>
 </table>
+
+### ⭐ Repository Statistics
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdialloC19&layout=compact&theme=radical&hide_border=false" alt="Top Languages">
+</div>
+
+<div align="center">
+  
+  [![Total Stars Earned](https://img.shields.io/badge/⭐%20Total%20Stars-Earned%20on%20GitHub-yellow?style=for-the-badge)](https://github.com/MdialloC19?tab=repositories&sort=stars)
+  
+</div>
+
+## 🏆 GitHub Trophies & Achievements
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MdialloC19&theme=radical&no-frame=false&no-bg=false&margin-w=5&row=1&column=7" alt="GitHub Trophies">
+</div>
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MdialloC19&theme=radical&no-frame=false&no-bg=false&margin-w=5&row=2&column=3" alt="More Trophies">
+</div>
+
+## 🐍 GitHub Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake.svg">
+</picture>
+
+<details>
+<summary>Technology badges and visual showcase</summary>
 
 ##  🛠️  🚀 My Skills 
 
@@ -129,17 +151,6 @@ I'm a passionate developer always looking for new challenges and innovations to 
 
 </div>
 
-
-## 🤖 AI & Machine Learning Expertise
-
-I'm passionate about artificial intelligence and machine learning. Here's what I work with:
-
-### 🧠 AI/ML Skills
-- **Machine Learning**: Supervised & Unsupervised Learning, Classification, Regression, Clustering
-- **Deep Learning**: Neural Networks, CNNs, RNNs, Transformers, LSTMs
-- **Computer Vision**: Image Recognition, Object Detection, Image Segmentation
-
-
 ### 🛠️ AI/ML Tools & Frameworks
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
@@ -152,47 +163,6 @@ I'm passionate about artificial intelligence and machine learning. Here's what I
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
   <img width="12" />
-</div>
-
-**Libraries**: scikit-learn, Keras, OpenCV, Hugging Face Transformers, spaCy, NLTK
-## 📊 My Language Trends & 📈 GitHub Stats  
-
-### 🔥 Contribution Activity & Streak
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MdialloC19&theme=radical&hide_border=false" alt="GitHub Streak Stats">
-</div>
-
-### 📈 Detailed Statistics
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <b>📊 Language Trends (Last Year)</b><br>
-      <img src="https://api.githubtrends.io/user/svg/MdialloC19/langs?time_range=one_year&use_percent=True&theme=bright_lights" alt="Language Trends">
-    </td>
-    <td align="center" width="50%">
-      <b>📈 GitHub Stats</b><br>
-      <img src="https://github-readme-stats.vercel.app/api?username=MdialloC19&show_icons=true&theme=radical&hide_border=false&count_private=true" alt="GitHub Stats">
-    </td>
-  </tr>
-</table>
-
-### ⭐ Repository Statistics
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdialloC19&layout=compact&theme=radical&hide_border=false" alt="Top Languages">
-</div>
-
-<div align="center">
-  
-  [![Total Stars Earned](https://img.shields.io/badge/⭐%20Total%20Stars-Earned%20on%20GitHub-yellow?style=for-the-badge)](https://github.com/MdialloC19?tab=repositories&sort=stars)
-  
-</div>
-
-## 🏆 GitHub Trophies & Achievements
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MdialloC19&theme=radical&no-frame=false&no-bg=false&margin-w=5&row=1&column=7" alt="GitHub Trophies">
-</div>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MdialloC19&theme=radical&no-frame=false&no-bg=false&margin-w=5&row=2&column=3" alt="More Trophies">
 </div>
 
 ## 🌐 Tech Stack Showcase - Rotating Technologies
@@ -299,37 +269,4 @@ I'm passionate about artificial intelligence and machine learning. Here's what I
   </table>
 </div>
 
-## 🐍 GitHub Contribution Snake
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake.svg">
-</picture>
-
-## 🚀 My Recent Focus Areas
-- **Embedded Systems** 🔌 - Satellite System,  microcontroller programming, real-time systems
-- **Full-Stack Development** 🏗️ - From backend APIs to frontend interfaces
-- **Rust Programming** 🦀 - Systems programming, WebAssembly, performance optimization
-- **AI/ML Applications** 🤖 - Building intelligent solutions with modern frameworks
-- **DevOps & Cloud** ☁️ - Containerization, CI/CD pipelines, cloud deployment
-
----
-
-
-
-
-## 🤝 What I Can Do For You
-
-- **Backend Development**: Build robust APIs (FastAPI, Node.js, Java, Rust)
-- **AI/ML Solutions**: Create ML models, analyze data, deploy AI pipelines
-- **Integration Services**: Integrate external services (SMS, payments, OAuth2, APIs, webhooks)
-- **System Architecture**: Design modern backend architectures (MongoDB Atlas, PostgreSQL, Redis)
-- **DevOps & Automation**: Set up automated deployment pipelines (Render, GitHub Actions, Docker)
-- **Embedded Systems**: Develop in C/C++/Rust for embedded systems (Arduino, ARM Cortex-M)
-- **Data Solutions**: Process and analyze large datasets with Python and ML tools
-- **Help you launch your project or scale your application!**
-
----
-
-✨ **Always ready for new projects, collaborations, or tech discussions!  
-Feel free to reach out, let's build cool things together!** ✨
+</details>
