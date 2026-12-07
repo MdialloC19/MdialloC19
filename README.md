@@ -69,46 +69,9 @@ I like the kind of bugs that make me draw a diagram. Bonus points if there’s a
 $ ./moussa --weekend
 [🛰️] Tinker with satellite simulations
 [♟️] Play chess and regret moving the queen too early
-[🔢] Turn pixels into digits
 ```
 
-### 🔢 Portrait in digits
-
-My GitHub avatar, rendered as numbers. No image link needed.
-
-```text
-              14771
-         1425559555527
-        2988889555999951
-       26624772966999965
-       369333332  579996
-      1955559965428666684
-       174442333599666883
-     14733568953966953589
-      17356345699543555351
-        362144569598869505
-      47963398639688869933244247771
-      424394   12968886592399553333341
-         3922239996086656942555333333337
-          4339996800869909333555555335952
-      777253356688065880633355555555595253
-   7334743555339523845885333555555999555332
-  203172535555399245952496995555555963333553
- 391 4355355555335522224495555555559895555332
- 2 7435355555555595553334259999999596999995597
-7573335555555955555555333341333359996500888992
-22723335555559555955555539539532447771777711174
-663653555555595555555555599808666955322442335569
-509305355599655595555999996866888888888888888688
-229569355596665959555999999535966668888800088809
-12389935559956669999999969559999999966699599887
-```
-
-<details>
-<summary>Technology badges and visual showcase</summary>
-
-##  🛠️  🚀 My Skills 
-
+## 🛠️ Technology badges
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
@@ -172,8 +135,7 @@ My GitHub avatar, rendered as numbers. No image link needed.
   <img width="12" />
 </div>
 
-## 🌐 Tech Stack Showcase - Rotating Technologies
-
+### 🌐 Tech stack showcase
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&color=00FF41&background=1F2937&center=true&vCenter=true&width=500&lines=🚀+CORE+TECHNOLOGIES+ROTATING;Java+•+C+•+React+spinning+around">
@@ -276,4 +238,3 @@ My GitHub avatar, rendered as numbers. No image link needed.
   </table>
 </div>
 
-</details>
