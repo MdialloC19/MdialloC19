@@ -32,6 +32,14 @@ I build software for scientific and engineering problems, with an emphasis on re
 
 [LinkedIn](https://www.linkedin.com/in/moussa-diallo2022/) · [Portfolio](https://www.mdialloc19.com) · [Email](mailto:moussa.diallo.dev@gmail.com)
 
+### ⚡ Stack badges
+
+![Python badge](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C badge](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Java badge](https://img.shields.io/badge/Java-A63228?style=flat-square&logo=openjdk&logoColor=white)
+![Linux badge](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
+![Jest badge](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+
 ## GitHub activity
 
 [![GitHub followers](https://img.shields.io/github/followers/MdialloC19?label=Followers&style=social)](https://github.com/MdialloC19)
@@ -43,7 +51,28 @@ I build software for scientific and engineering problems, with an emphasis on re
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MdialloC19&theme=radical&hide_border=false" width="495" alt="GitHub Streak Stats">
 </div>
 
-## 🐍 GitHub Contribution Snake
+## 🏆 GitHub trophy shelf
+
+<div align="center">
+<a href="https://github.com/MdialloC19?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="82" alt="Pull Shark ×2"></a>
+<a href="https://github.com/MdialloC19?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="82" alt="Quickdraw"></a>
+<a href="https://github.com/MdialloC19?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="82" alt="YOLO"></a>
+<br>
+<strong>Pull Shark ×2 · Quickdraw · YOLO</strong>
+</div>
+
+## 🎮 Developer side quests
+
+I like the kind of bugs that make me draw a diagram. Bonus points if there’s an orbit involved.
+
+```text
+$ ./moussa --weekend
+[🛰️] Tinker with satellite simulations
+[♟️] Play chess and regret moving the queen too early
+[🐍] Feed the contribution snake
+```
+
+### 🐍 GitHub Contribution Snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdialloC19/MdialloC19/main/dist/github-contribution-grid-snake.svg">
