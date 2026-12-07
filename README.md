@@ -2,7 +2,7 @@
 
 **Software Engineer · Applied Machine Learning · Scientific Computing · Embedded Systems**
 
-I build software for scientific and engineering problems, with an emphasis on reproducible experiments and clearly stated limits. At SENSAT Sénégal, I worked on embedded software and simulation for the GaindeSat program. My current focus is on evaluating machine learning systems and protecting personal data in LLM workflows.
+I build software for scientific and engineering problems, with an emphasis on reproducible experiments and clearly stated limits. I worked on embedded software and simulation,  my current focus is on evaluating machine learning systems and protecting personal data in LLM workflows.
 
 [Portfolio](https://www.mdialloc19.com) · [LinkedIn](https://www.linkedin.com/in/moussa-diallo2022/)
 
